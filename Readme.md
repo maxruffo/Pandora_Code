@@ -1,6 +1,6 @@
 # Aufbau
 
-# Interesting_Jailbreaks.txt
+## Interesting_Jailbreaks.txt
 - Enthält einige manuell aussortierte Jailbreaks, die im Verlauf der Implementierung aufgrund ihrer Art und Weise besonders interessant waren.
 
 ## Analysis
